@@ -3,11 +3,11 @@
 # Połączenie Wi-Fi
 
 1. Otwórz ustawienia Wi-Fi telefonu.
-2. Wybierz sieć **eTarget** utworzoną przez kamerę.
+2. Wybierz sieć `eTarget-test` utworzoną przez kamerę.
 3. Jeśli telefon wyświetli informację o braku internetu, wybierz opcję pozostania w tej sieci.
-4. Sprawdź, czy telefon nadal jest połączony z siecią **eTarget**, i otwórz aplikację.
+4. Sprawdź, czy telefon nadal jest połączony z siecią `eTarget-test`, i otwórz aplikację.
 
-> Do uzupełnienia — sposób uzyskania danych dostępowych, jeśli są wymagane, oraz przykładowy ekran połączenia.
+Hasło do sieci znajdziesz w pliku `etarget-ap.conf` z własnej paczki, w polu `wpa_passphrase`. Nie udostępniaj tego pliku publicznie.
 
 ---
 

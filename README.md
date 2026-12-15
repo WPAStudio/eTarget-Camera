@@ -1,14 +1,23 @@
+![eTarget](images/banner.png)
+
 # eTarget Camera
 
 **[Polski — instrukcja](docs/pl/README.md) · [English — guide](docs/en/README.md)**
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/WPAStudio)
 
 Use the LSC Smart Connect indoor IP camera sold by Action (item **3215672**) for a live view in eTarget. With the project firmware on a microSD card, the camera creates a local Wi-Fi network. A power bank can supply power. No internet connection is needed for live viewing.
 
 Kamera wewnętrzna LSC Smart Connect z Action (nr **3215672**) pozwala wyświetlać obraz na żywo w eTarget. Dzięki autorskiemu oprogramowaniu na karcie microSD kamera tworzy lokalną sieć Wi-Fi. Możesz ją zasilić z powerbanku. Podgląd działa bez internetu.
 
-> **Draft / Wersja robocza**\
-> This repository contains documentation only. Firmware files and installation instructions are pending.\
-> Repozytorium zawiera wyłącznie dokumentację. Pliki firmware i instrukcja instalacji pojawią się później.
+| | 🇵🇱 Polski | 🇬🇧 English |
+|---|---|---|
+| **v0.4.1** | Autor potwierdził działanie na **LSC 3215672.1**. | The author tested this build successfully on **LSC 3215672.1**. |
+| **microSD** | FAT32 · pliki w katalogu głównym | FAT32 · files in the card root |
+| **Wi-Fi** | `eTarget-test` · tylko lokalnie | `eTarget-test` · local use only |
+
+> **PL** Repozytorium zawiera instrukcję. Do instalacji potrzebujesz osobnej paczki v0.4.1.\
+> **EN** This repository contains the guide. Setup requires a separate v0.4.1 package.
 
 | | Polski | English |
 |---|---|---|
@@ -18,5 +27,13 @@ Kamera wewnętrzna LSC Smart Connect z Action (nr **3215672**) pozwala wyświetl
 | 04 | [Połączenie Wi-Fi](docs/pl/04-connection.md) | [Wi-Fi connection](docs/en/04-connection.md) |
 | 05 | [Podgląd w eTarget](docs/pl/05-application.md) | [Live view in eTarget](docs/en/05-application.md) |
 | 06 | [Rozwiązywanie problemów](docs/pl/06-troubleshooting.md) | [Troubleshooting](docs/en/06-troubleshooting.md) |
+
+## Wsparcie / Support
+
+Jeśli projekt Ci się przydał, [postaw mi kawę](https://buymeacoffee.com/WPAStudio) ☕
+
+If you found this project useful, [buy me a coffee](https://buymeacoffee.com/WPAStudio) ☕
+
+---
 
 WPA Studio · Independent project / Projekt niezależny

@@ -6,7 +6,7 @@
 
 1. Charge the power bank. Check that its output matches the power requirements on the camera label.
 2. Connect the camera to the power bank with the USB-C cable.
-3. Wait for **eTarget** to appear in the list of Wi-Fi networks on your phone.
+3. Allow about two minutes for `eTarget-test` to appear in the list of Wi-Fi networks on your phone.
 
 Runtime depends on the power bank capacity and the camera’s power consumption.
 

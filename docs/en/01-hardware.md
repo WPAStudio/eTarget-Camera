@@ -2,6 +2,8 @@
 
 # Hardware
 
+<img src="../../images/camera.jpg" width="420" alt="LSC Smart Connect 3215672.1">
+
 | What you need | What to check |
 |---|---|
 | [LSC Smart Connect 1080p indoor IP camera](https://www.action.com/pl-pl/p/3215672/inteligentna-wewnetrzna-kamera-ip-lsc-smart-connect/) | Look for Action item **3215672** on the box. |
@@ -12,7 +14,7 @@
 
 The space estimate covers the project files only. Recording video requires additional storage.
 
-> Pending — a photo of the label and the tested hardware revision.
+> **Check the camera label.** **3215672** is the Action item number. The author verified package v0.4.1 on **LSC 3215672.1**. Use this package only with this revision.
 
 ---
 
