@@ -10,6 +10,10 @@ Use the LSC Smart Connect indoor IP camera sold by Action (item **3215672**) for
 
 Kamera wewnętrzna LSC Smart Connect z Action (nr **3215672**) pozwala wyświetlać obraz na żywo w eTarget. Dzięki autorskiemu oprogramowaniu na karcie microSD kamera tworzy lokalną sieć Wi-Fi. Możesz ją zasilić z powerbanku. Podgląd działa bez internetu.
 
+**Chcesz zostać testerem eTarget?** Wyślij e-mail na [kontakt@wpastudio.pl](mailto:kontakt@wpastudio.pl).
+
+**Want to become an eTarget tester?** Email [kontakt@wpastudio.pl](mailto:kontakt@wpastudio.pl).
+
 | | 🇵🇱 Polski | 🇬🇧 English |
 |---|---|---|
 | **v0.4.1** | Autor potwierdził działanie na **LSC 3215672.1**. | The author tested this build successfully on **LSC 3215672.1**. |
@@ -32,6 +36,14 @@ Kamera wewnętrzna LSC Smart Connect z Action (nr **3215672**) pozwala wyświetl
 | 04 | [Połączenie Wi-Fi](docs/pl/04-connection.md) | [Wi-Fi connection](docs/en/04-connection.md) |
 | 05 | [Podgląd w eTarget](docs/pl/05-application.md) | [Live view in eTarget](docs/en/05-application.md) |
 | 06 | [Rozwiązywanie problemów](docs/pl/06-troubleshooting.md) | [Troubleshooting](docs/en/06-troubleshooting.md) |
+
+## eTarget · [Zrzuty ekranu](docs/pl/README.md#aplikacja-etarget) / [Screenshots](docs/en/README.md#the-etarget-app)
+
+| Ustawienia | Trening | Podgląd z kamery telefonu |
+| :---: | :---: | :---: |
+| [<img src="images/app/pl/04-settings.png" alt="Ustawienia" width="240">](images/app/pl/04-settings.png) | [<img src="images/app/pl/02-journal.png" alt="Trening" width="240">](images/app/pl/02-journal.png) | [<img src="images/app/pl/06-live-preview.png" alt="Podgląd z kamery telefonu" width="240">](images/app/pl/06-live-preview.png) |
+
+[Wszystkie zrzuty po polsku](docs/pl/README.md#aplikacja-etarget) · [All screenshots in English](docs/en/README.md#the-etarget-app)
 
 ## Wsparcie / Support
 

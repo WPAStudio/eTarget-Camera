@@ -10,6 +10,8 @@ Kamera tworzy sieć Wi-Fi, a telefon odbiera obraz bezpośrednio z kamery. Do po
 
 **Masz już przygotowaną kamerę?** Zacznij od [podłączenia zasilania](03-power.md).
 
+**Chcesz zostać testerem eTarget?** Wyślij e-mail na [kontakt@wpastudio.pl](mailto:kontakt@wpastudio.pl).
+
 ## Spis treści
 
 1. [Sprzęt](01-hardware.md)
@@ -18,6 +20,18 @@ Kamera tworzy sieć Wi-Fi, a telefon odbiera obraz bezpośrednio z kamery. Do po
 4. [Połączenie Wi-Fi](04-connection.md)
 5. [Podgląd w eTarget](05-application.md)
 6. [Rozwiązywanie problemów](06-troubleshooting.md)
+
+## Aplikacja eTarget
+
+Wybierz zrzut, aby zobaczyć go w pełnym rozmiarze.
+
+| Ustawienia | Trening | Podgląd z kamery telefonu |
+| :---: | :---: | :---: |
+| [<img src="../../images/app/pl/04-settings.png" alt="Ustawienia" width="240">](../../images/app/pl/04-settings.png) | [<img src="../../images/app/pl/02-journal.png" alt="Trening" width="240">](../../images/app/pl/02-journal.png) | [<img src="../../images/app/pl/06-live-preview.png" alt="Podgląd z kamery telefonu" width="240">](../../images/app/pl/06-live-preview.png) |
+
+| Analiza zdjęcia | Historia | Eksport oznaczeń |
+| :---: | :---: | :---: |
+| [<img src="../../images/app/pl/01-photo.png" alt="Analiza zdjęcia" width="240">](../../images/app/pl/01-photo.png) | [<img src="../../images/app/pl/03-history.png" alt="Historia" width="240">](../../images/app/pl/03-history.png) | [<img src="../../images/app/pl/05-export.png" alt="Eksport oznaczeń" width="240">](../../images/app/pl/05-export.png) |
 
 ## Wsparcie
 

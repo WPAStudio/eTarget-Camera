@@ -16,7 +16,11 @@ Jeśli pojawi się komunikat **Podgląd kamery jest wyłączony**, wybierz **Sko
 
 Wróć do zakładki **Trening** i otwórz **Podgląd kamery**. Powinien pojawić się obraz na żywo.
 
-> Do uzupełnienia — zrzuty ekranu, wersja aplikacji i ponowne połączenie po wyłączeniu kamery.
+| Ustawienia | Trening | Podgląd z kamery telefonu |
+| :---: | :---: | :---: |
+| [<img src="../../images/app/pl/04-settings.png" alt="Ustawienia" width="240">](../../images/app/pl/04-settings.png) | [<img src="../../images/app/pl/02-journal.png" alt="Trening" width="240">](../../images/app/pl/02-journal.png) | [<img src="../../images/app/pl/06-live-preview.png" alt="Podgląd z kamery telefonu" width="240">](../../images/app/pl/06-live-preview.png) |
+
+Na zrzucie źródłem obrazu jest **Kamera telefonu**. Aby zobaczyć obraz z kamery LSC, otwórz listę u góry podglądu i wybierz **Kamera RTSP**.
 
 ---
 

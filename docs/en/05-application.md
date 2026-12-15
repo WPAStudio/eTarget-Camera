@@ -2,7 +2,7 @@
 
 # Live view in eTarget
 
-The labels below match the Polish interface shown in the demo. English descriptions explain what to select.
+The screenshots show the English interface. Polish button names match the setup video.
 
 ## Add the camera
 
@@ -18,7 +18,11 @@ If the app says **Podgląd kamery jest wyłączony** (Camera preview is off), se
 
 Return to **Trening** (Training) and open **Podgląd kamery** (Camera preview). You should see live video.
 
-> Pending — screenshots, app version and reconnection after a power cycle.
+| Settings | Training | Phone camera preview |
+| :---: | :---: | :---: |
+| [<img src="../../images/app/en/04-settings.png" alt="Settings" width="240">](../../images/app/en/04-settings.png) | [<img src="../../images/app/en/02-journal.png" alt="Training" width="240">](../../images/app/en/02-journal.png) | [<img src="../../images/app/en/06-live-preview.png" alt="Phone camera preview" width="240">](../../images/app/en/06-live-preview.png) |
+
+The screenshot shows **Phone camera** as the source. To view the LSC feed, open the source menu at the top of the preview and select your RTSP camera.
 
 ---
 
