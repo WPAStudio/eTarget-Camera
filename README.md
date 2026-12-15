@@ -10,6 +10,11 @@ Use the LSC Smart Connect indoor IP camera sold by Action (item **3215672**) for
 
 Kamera wewnętrzna LSC Smart Connect z Action (nr **3215672**) pozwala wyświetlać obraz na żywo w eTarget. Dzięki autorskiemu oprogramowaniu na karcie microSD kamera tworzy lokalną sieć Wi-Fi. Możesz ją zasilić z powerbanku. Podgląd działa bez internetu.
 
+<p align="center">
+  <img src="images/camera.jpg" width="460" alt="Kamera LSC Smart Connect 3215672.1 / LSC Smart Connect 3215672.1 camera"><br>
+  <strong>LSC Smart Connect 3215672.1</strong> · <a href="https://www.action.com/pl-pl/p/3215672/inteligentna-wewnetrzna-kamera-ip-lsc-smart-connect/">Action 3215672</a>
+</p>
+
 **Chcesz zostać testerem eTarget?** Wyślij e-mail na [kontakt@wpastudio.pl](mailto:kontakt@wpastudio.pl).
 
 **Want to become an eTarget tester?** Email [kontakt@wpastudio.pl](mailto:kontakt@wpastudio.pl).
