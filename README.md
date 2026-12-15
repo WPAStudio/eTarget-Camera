@@ -42,6 +42,16 @@ Kamera wewnętrzna LSC Smart Connect z Action (nr **3215672**) pozwala wyświetl
 | 05 | [Podgląd w eTarget](docs/pl/05-application.md) | [Live view in eTarget](docs/en/05-application.md) |
 | 06 | [Rozwiązywanie problemów](docs/pl/06-troubleshooting.md) | [Troubleshooting](docs/en/06-troubleshooting.md) |
 
+## Podgląd na długim dystansie / Long-range target viewing
+
+**PL** Wkrótce pokażę, jak zbudować własny zestaw do podglądu tarczy na długim dystansie. Na zdjęciu mój zestaw na strzelnicy.
+
+**EN** I’ll soon show you how to build your own long-range target camera system. Here’s my setup at the range.
+
+<p align="center">
+  <img src="images/long-range.png" width="460" alt="Zestaw na statywie i trzy tarcze na strzelnicy / Tripod-mounted setup and three targets at the range">
+</p>
+
 ## eTarget · [Zrzuty ekranu](docs/pl/README.md#aplikacja-etarget) / [Screenshots](docs/en/README.md#the-etarget-app)
 
 | Ustawienia | Trening | Podgląd z kamery telefonu |
