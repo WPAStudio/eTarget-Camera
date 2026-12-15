@@ -16,8 +16,13 @@ Kamera wewnętrzna LSC Smart Connect z Action (nr **3215672**) pozwala wyświetl
 | **microSD** | FAT32 · pliki w katalogu głównym | FAT32 · files in the card root |
 | **Wi-Fi** | `eTarget-test` · tylko lokalnie | `eTarget-test` · local use only |
 
-> **PL** Repozytorium zawiera instrukcję. Do instalacji potrzebujesz osobnej paczki v0.4.1.\
-> **EN** This repository contains the guide. Setup requires a separate v0.4.1 package.
+### [Pobierz firmware / Download firmware v0.4.1](firmware/v0.4.1/eTarget-Camera-v0.4.1-LSC3215672.1.zip)
+
+**PL** Na GitHubie otwórz plik ZIP i wybierz **Download raw file**. Rozpakuj archiwum i skopiuj zawartość folderu `SD` na kartę FAT32. [Pełna instrukcja i hasło Wi-Fi](docs/pl/02-installation.md).
+
+**EN** On GitHub, open the ZIP and select **Download raw file**. Extract it and copy the contents of `SD` to a FAT32 card. [Full instructions and Wi-Fi password](docs/en/02-installation.md).
+
+[SHA-256](firmware/v0.4.1/SHA256SUMS) · [Pliki karty / Card files](firmware/v0.4.1/SD/)
 
 | | Polski | English |
 |---|---|---|

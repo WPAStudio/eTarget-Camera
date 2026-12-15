@@ -8,8 +8,8 @@ The eTarget developer verified **v0.4.1** on the **LSC 3215672.1** camera. The p
 
 ## Prepare the card
 
-1. Obtain the separate v0.4.1 package. This repository contains only the guide. Extract the package on your computer and open the `SD` folder.
-2. Check that `etarget-hostapd.bin` is present and larger than zero bytes. If it is missing, see the build section below.
+1. [Download the v0.4.1 ZIP](../../firmware/v0.4.1/eTarget-Camera-v0.4.1-LSC3215672.1.zip) and extract it on your computer. The package includes the compiled binary.
+2. Open the `SD` folder. If you already have the full repository, use [firmware/v0.4.1/SD](../../firmware/v0.4.1/SD/) directly.
 3. Back up the card. Use an empty **FAT32** microSD card. Formatting erases existing data.
 4. Copy the **contents** of the `SD` folder directly to the card. Opening the card should show all nine files, including both names starting with `_`.
 
@@ -26,6 +26,10 @@ microSD/
 └── hostapd
 ```
 
+**Wi-Fi network** `eTarget-test` · **Default password** `tojesttest`
+
+All copies of the package share this password. To set your own, edit `wpa_passphrase` in `etarget-ap.conf` on your card before powering on the camera. Use 8 to 63 ASCII characters. Reconnect your phone using the new password.
+
 ## First start
 
 1. Eject the card from your computer and insert it into the camera with the power disconnected.
@@ -33,10 +37,6 @@ microSD/
 3. Look for `eTarget-test` on your phone. Continue to [Wi-Fi setup](04-connection.md) or [troubleshooting](06-troubleshooting.md).
 
 To return to normal startup, disconnect power, remove the card and power the camera back on.
-
-### Source package only, on macOS
-
-If the binary is missing and you have the full source package, start Docker Desktop. In Terminal, open the directory containing `build.command` and run `bash build.command`. After a successful build, check for `SD/etarget-hostapd.bin`. If the build fails, check `build.log` before preparing the card.
 
 ---
 

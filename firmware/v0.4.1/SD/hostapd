@@ -1,0 +1,108 @@
+#!/bin/sh
+# eTarget v0.4: temporary test, no flash modifications.
+PATH=/usr/bin:/usr/sbin:/bin:/sbin
+export PATH
+SD=/mnt
+if [ ! -f "$SD/etarget-v04.txt" ]; then
+    SD=/tmp/etarget-v04-sd
+    mkdir -p "$SD"
+    mount /dev/mmcblk0p1 "$SD" 2>/dev/null || mount /dev/mmcblk0 "$SD" 2>/dev/null || exit 1
+fi
+[ -f "$SD/etarget-v04.txt" ] || exit 1
+if [ "$SD" = /mnt ]; then
+    mkdir -p /tmp/etarget-v04-sd
+    if mount /dev/mmcblk0p1 /tmp/etarget-v04-sd 2>/dev/null || mount /dev/mmcblk0 /tmp/etarget-v04-sd 2>/dev/null; then
+        [ ! -f /tmp/etarget-v04-sd/etarget-v04.txt ] || SD=/tmp/etarget-v04-sd
+    fi
+fi
+LOG="$SD/etarget-ap-v04.log"
+exec >>"$LOG" 2>&1
+mkdir /tmp/etarget-v04-once 2>/dev/null || exit 0
+umask 077
+WORK=/tmp/etarget-v04
+mkdir -p "$WORK/ctrl" || exit 1
+echo '--- eTarget v0.4.1 hostapd test ---'
+date
+if [ ! -s "$SD/etarget-hostapd.bin" ]; then
+    echo 'ERROR: missing etarget-hostapd.bin; run build.command on computer first'
+    sync
+    exit 1
+fi
+cp "$SD/etarget-hostapd.bin" "$WORK/etarget-hostapd" || exit 1
+chmod 700 "$WORK/etarget-hostapd" || exit 1
+cp "$SD/etarget-ap.conf" "$WORK/ap.conf" || exit 1
+cp "$SD/etarget-dhcp.conf" "$WORK/dhcp.conf" || exit 1
+sync
+(
+    sleep 30
+    echo '--- Before AP ---'
+    ifconfig wlan0
+    iwconfig wlan0 2>&1
+    iwpriv wlan0 2>&1
+    netstat -lnt
+    VERSION_RC=0
+    "$WORK/etarget-hostapd" -v >"$WORK/version.log" 2>&1 || VERSION_RC=$?
+    cat "$WORK/version.log"
+    case "$VERSION_RC" in
+        0|1) ;;
+        *) echo "ERROR: binary exit $VERSION_RC"; sync; exit 1;;
+    esac
+    if ! grep -q 'hostapd v2.8' "$WORK/version.log"; then
+        echo 'ERROR: binary could not execute'; sync; exit 1
+    fi
+    if pidof wpa_supplicant >/dev/null 2>&1; then
+        echo 'ERROR: another wpa_supplicant is active; not replacing it'; sync; exit 1
+    fi
+    if ! ifconfig wlan0 | grep -q '172\.14\.10\.1'; then
+        echo 'ERROR: factory AP address missing; not changing network'; sync; exit 1
+    fi
+    killall udhcpd 2>/dev/null || true
+    sleep 1
+    if pidof udhcpd >/dev/null 2>&1; then
+        echo 'ERROR: factory DHCP still active'; sync; exit 1
+    fi
+    ifconfig wlan0 192.168.10.1 netmask 255.255.255.0 up || exit 1
+    echo '--- Start hostapd ---'
+    "$WORK/etarget-hostapd" -d "$WORK/ap.conf" </dev/null >"$WORK/ap.log" 2>&1 &
+    HP=$!
+    READY=0
+    for t in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15; do
+        sleep 2
+        if ! kill -0 "$HP" 2>/dev/null; then break; fi
+        if grep -q 'AP-ENABLED' "$WORK/ap.log"; then READY=1; break; fi
+    done
+    tail -n 120 "$WORK/ap.log"
+    iwconfig wlan0 2>&1
+    if [ "$READY" -ne 1 ]; then
+        echo 'ERROR: hostapd AP startup not confirmed; no DHCP started'
+        kill "$HP" 2>/dev/null || true
+        ifconfig wlan0 172.14.10.1 netmask 255.255.0.0 up 2>&1
+        dmesg | grep -Ei 'atbm|wlan0|cfg80211|nl80211' | tail -n 80
+        netstat -lnt
+        sync
+        exit 1
+    fi
+    ifconfig wlan0 192.168.10.1 netmask 255.255.255.0 up || exit 1
+    echo '--- Start DHCP ---'
+    : > "$WORK/leases"
+    /usr/sbin/udhcpd -f "$WORK/dhcp.conf" </dev/null >"$WORK/dhcp.log" 2>&1 &
+    DP=$!
+    for t in 1 2 3; do
+        sleep 5
+        echo '--- AP snapshot ---'
+        date
+        kill -0 "$HP" 2>/dev/null && echo 'hostapd running' || echo 'ERROR: hostapd stopped'
+        kill -0 "$DP" 2>/dev/null && echo 'DHCP running' || echo 'ERROR: DHCP stopped'
+        ifconfig wlan0
+        iwconfig wlan0 2>&1
+        netstat -lnt
+        netstat -lnu
+        cat "$WORK/dhcp.log"
+        tail -n 70 "$WORK/ap.log"
+        sync
+        [ "$t" = 3 ] || sleep 15
+    done
+    echo '--- END ---'
+    sync
+) </dev/null >>"$LOG" 2>&1 &
+exit 0

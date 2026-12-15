@@ -8,8 +8,8 @@ Autor eTarget potwierdził działanie **v0.4.1** na kamerze **LSC 3215672.1**. P
 
 ## Przygotuj kartę
 
-1. Przygotuj osobną paczkę v0.4.1. W tym repozytorium znajdziesz samą instrukcję. Rozpakuj paczkę na komputerze i otwórz folder `SD`.
-2. Sprawdź, czy zawiera plik `etarget-hostapd.bin` o rozmiarze większym niż zero. Jeśli go brakuje, przejdź do sekcji o kompilacji poniżej.
+1. [Pobierz ZIP v0.4.1](../../firmware/v0.4.1/eTarget-Camera-v0.4.1-LSC3215672.1.zip) i rozpakuj go na komputerze. Pakiet zawiera skompilowany plik binarny.
+2. Otwórz folder `SD`. Jeśli masz już całe repozytorium, użyj bezpośrednio [firmware/v0.4.1/SD](../../firmware/v0.4.1/SD/).
 3. Zrób kopię danych z karty. Użyj pustej karty microSD **FAT32**. Formatowanie usuwa dotychczasowe dane.
 4. Skopiuj **zawartość** folderu `SD` bezpośrednio na kartę. Po otwarciu karty powinno być widać wszystkie dziewięć plików, w tym oba pliki z nazwami zaczynającymi się od `_`.
 
@@ -26,6 +26,10 @@ microSD/
 └── hostapd
 ```
 
+**Sieć Wi-Fi** `eTarget-test` · **Hasło domyślne** `tojesttest`
+
+Hasło jest wspólne dla wszystkich kopii pakietu. Aby ustawić własne, przed włączeniem kamery zmień wartość `wpa_passphrase` w pliku `etarget-ap.conf` na swojej karcie. Użyj od 8 do 63 znaków ASCII. Po zmianie połącz telefon z siecią przy użyciu nowego hasła.
+
 ## Pierwsze uruchomienie
 
 1. Wysuń kartę z komputera i włóż ją do kamery przy odłączonym zasilaniu.
@@ -33,10 +37,6 @@ microSD/
 3. Na telefonie sprawdź, czy widzisz sieć `eTarget-test`. Przejdź do [połączenia Wi-Fi](04-connection.md) albo [diagnostyki](06-troubleshooting.md).
 
 Aby wrócić do zwykłego uruchamiania, odłącz zasilanie, wyjmij kartę i włącz kamerę ponownie.
-
-### Tylko dla paczki źródłowej na macOS
-
-Jeśli brakuje pliku binarnego, a masz pełną paczkę źródłową, uruchom Docker Desktop. W Terminalu otwórz katalog zawierający `build.command` i wykonaj `bash build.command`. Po udanej kompilacji sprawdź obecność `SD/etarget-hostapd.bin`. Jeśli kompilacja się nie powiedzie, sprawdź `build.log` przed przygotowaniem karty.
 
 ---
 
